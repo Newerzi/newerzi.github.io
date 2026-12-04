@@ -14,61 +14,55 @@
   const ruServiceData = [
     {
       key: 'branding', title: 'Брендинг', image: '/assets/service-branding.png',
-      description: 'Создаём основу визуального образа бренда — от отдельного знака до цельной системы и правил её применения.',
+      description: 'Создаём цельную визуальную систему бренда и правила, которые помогают последовательно применять её в работе.',
       items: [
-        ['Логотип', 'Разрабатываем основной знак и его базовые версии, чтобы бренд уверенно узнавался в цифровой среде и на физических носителях.'],
-        ['Айдентика / визуальная система', 'Собираем типографику, палитру, композиционные принципы и правила работы с изображениями в единый узнаваемый язык.'],
-        ['Маскот', 'Создаём персонажа с понятным характером и визуальными особенностями для коммуникации и контента.']
+        ['Айдентика бренда', 'Собираем знак, типографику, палитру, композиционные принципы и правила изображений в единый узнаваемый язык.', 'Стартовый пакет включает визуальную концепцию, основной знак, палитру, типографику и краткий гайд.'],
+        ['Ребрендинг', 'Обновляем существующий визуальный образ: сохраняем узнаваемое, исправляем слабые элементы и задаём актуальные правила системы.', 'Стартовая цена включает аудит текущего образа, одну обновлённую концепцию и базовый комплект правил.'],
+        ['Система носителей бренда', 'Переносим готовую айдентику на ключевые материалы и собираем единые правила для дальнейших адаптаций.', 'Базовый комплект включает пять согласованных носителей на основе существующей айдентики.']
       ]
     },
     {
       key: 'web', title: 'Веб-дизайн', image: '/assets/service-web.png', activeImage: '/assets/service-web-active.png',
       description: 'Проектируем лендинги и многостраничные сайты: выстраиваем структуру, сценарий, интерфейс и адаптивные состояния.',
       items: [
-        ['Лендинг', 'Одностраничный сайт с последовательной подачей продукта, продуманными смысловыми блоками и адаптацией под основные экраны.'],
-        ['Многостраничный сайт', 'Система связанных страниц с общей логикой навигации, повторяемыми компонентами и понятной структурой контента.']
+        ['Лендинг', 'Одностраничный сайт, который последовательно раскрывает продукт и ведёт пользователя к целевому действию.', 'Стартовая цена включает структуру до 8 блоков, дизайн ключевой страницы и мобильную адаптацию.'],
+        ['Многостраничный сайт', 'Система связанных страниц с общей навигацией, повторяемыми компонентами и понятной структурой контента.', 'Стартовая цена включает структуру и дизайн до 5 уникальных страниц с мобильными версиями.'],
+        ['Интерфейс сервиса или приложения', 'Проектируем пользовательский сценарий, ключевые экраны и состояния цифрового продукта.', 'Стартовая цена включает один основной сценарий и до 8 ключевых экранов с прототипом.']
       ]
     },
     {
       key: 'social', title: 'Социальные сети', image: '/assets/service-social.png',
       description: 'Собираем узнаваемое оформление профиля и систему регулярного контента, которую удобно поддерживать и развивать.',
       items: [
-        ['Оформление соцсетей', 'Формируем единый вид профиля: аватар, обложки, основные шаблоны и правила подачи визуальных материалов.'],
-        ['Пост / квадрат', 'Разрабатываем отдельную публикацию под конкретную задачу с учётом существующего стиля и требований площадки.'],
-        ['5 постов в одной системе', 'Создаём серию взаимосвязанных публикаций, которые сохраняют общий ритм, композицию и узнаваемость.']
+        ['Система оформления профиля', 'Формируем единый вид профиля: аватар, обложки, ключевые шаблоны и правила подачи визуальных материалов.', 'Базовый комплект: аватар, одна обложка, три шаблона публикаций и правила их использования.'],
+        ['Контент-система из 5 макетов', 'Создаём пять взаимосвязанных публикаций, которые сохраняют общий ритм, композицию и узнаваемость.', 'Базовый комплект: пять готовых макетов для одной площадки в согласованной визуальной системе.'],
+        ['Оформление рекламной кампании', 'Собираем серию связанных публикаций и форматов вокруг одного запуска, продукта или события.', 'Базовый комплект включает одну концепцию и шесть адаптированных рекламных макетов.']
       ]
     },
     {
       key: 'print', title: 'Печать и реклама', image: '/assets/service-print.png',
       description: 'Готовим рекламные, печатные и сувенирные материалы с учётом формата, носителя и технических требований производства.',
       items: [
-        ['Баннер', 'Собираем рекламную композицию с ясной иерархией и адаптируем её под нужный размер и площадку размещения.'],
-        ['Ролл-ап', 'Проектируем вертикальный выставочный макет, который быстро считывается с расстояния и готов к печати.'],
-        ['Бейдж', 'Оформляем персональную карточку участника или сотрудника с учётом переменных данных и способа печати.'],
-        ['Сертификат / диплом', 'Создаём аккуратный официальный макет и подготавливаем файл для печати или цифровой выдачи.'],
-        ['Стикер', 'Разрабатываем отдельную графику для наклейки с учётом формы, контура реза и масштаба.'],
-        ['Стикерпак 6–8 шт.', 'Собираем серию тематически связанных стикеров в единой стилистике.'],
-        ['Сувенирная продукция', 'Адаптируем графику под выбранный готовый носитель и требования производства.'],
-        ['Обложка блокнота', 'Разрабатываем лицевую и оборотную стороны обложки и подготавливаем их к печати.'],
-        ['Блокнот с внутренними страницами', 'Оформляем обложку и систему внутренних страниц как единый печатный продукт.'],
-        ['Векторизация', 'Аккуратно переводим растровые изображения или объекты в масштабируемую векторную графику.']
+        ['Рекламный макет', 'Собираем самостоятельный баннер или креатив с ясной иерархией под конкретную площадку размещения.', 'Базовый комплект: один макет, один размер, подготовка к размещению и один круг правок.'],
+        ['Комплект печатных материалов', 'Объединяем несколько носителей — например ролл-ап, бейдж и сертификат — в одну производственную систему.', 'Стартовая цена включает визуальное направление и три согласованных печатных носителя.'],
+        ['Серия макетов для мерча', 'Адаптируем идею под одежду или сувенирную продукцию и готовим файлы для производства.', 'Стартовая цена включает одну концепцию и три позиции мерча.']
       ]
     },
     {
       key: 'events', title: 'Мероприятия', event: true,
       description: 'Создаём визуальную систему события и адаптируем её под необходимые носители, навигацию, коммуникацию и тираж.',
       items: [
-        ['Персонализация большого тиража', 'Подготавливаем серию макетов с переменными именами, номерами или другими данными без потери единого стиля.'],
-        ['Небольшое мероприятие', 'Формируем базовый образ события и комплект основных носителей для анонса и проведения.'],
-        ['Большое мероприятие', 'Разрабатываем расширенную систему для сцены, навигации, социальных сетей, раздаточных и печатных материалов.']
+        ['Визуальная система мероприятия', 'Создаём образ события и адаптируем его для анонса, навигации, сцены и ключевых печатных материалов.', 'Стартовая цена включает ключевой образ и четыре основных носителя мероприятия.'],
+        ['Персонализация тиража', 'Подготавливаем серию макетов с переменными именами, номерами или другими данными без потери единого стиля.', 'Стартовая цена включает шаблон, подготовку таблицы и до 50 персонализированных макетов.'],
+        ['Навигация мероприятия', 'Проектируем понятную систему указателей, зон и информационных поверхностей в стиле события.', 'Стартовая цена включает схему и до шести навигационных носителей.']
       ]
     },
     {
       key: 'motion', title: 'Моушн-дизайн', image: '/assets/service-motion.png',
       description: 'Добавляем движение в рекламные материалы и визуальную коммуникацию, сохраняя характер и правила проекта.',
       items: [
-        ['Короткий рекламный креатив', 'Создаём компактную анимацию для объявления, публикации или digital-размещения с быстрым и понятным сообщением.'],
-        ['Анимационный монтаж', 'Собираем ролик из исходных материалов, добавляем титры, переходы и графические акценты.']
+        ['Моушн-креатив до 10 секунд', 'Создаём компактную анимацию для объявления, публикации или digital-размещения с быстрым сообщением.', 'Стартовая цена включает один сценарный ход, базовую 2D-анимацию и один формат экспорта.'],
+        ['Анимационный монтаж до 60 секунд', 'Собираем ролик из готовых материалов, добавляем титры, переходы и графические акценты.', 'Стартовая цена включает монтаж предоставленных материалов, титры и базовую работу со звуком.']
       ]
     }
   ];
@@ -76,65 +70,185 @@
   const enServiceData = [
     {
       key: 'branding', title: 'Branding', image: '/assets/service-branding.png',
-      description: 'We build the visual foundation of a brand — from a single mark to a coherent system and clear rules for using it.',
+      description: 'We build a coherent visual identity and practical rules for applying it consistently.',
       items: [
-        ['Logo', 'We design the primary mark and its core versions so the brand remains recognizable across digital and physical media.'],
-        ['Identity / visual system', 'We combine typography, color, composition and image direction into one recognizable visual language.'],
-        ['Mascot', 'We create a character with a distinct personality and visual traits for communication and content.']
+        ['Brand identity', 'We combine the mark, typography, color, composition and image direction into one recognizable visual language.', 'The starter package includes one visual concept, the main mark, color, typography and a concise usage guide.'],
+        ['Rebranding', 'We retain what is recognizable, repair weak elements and rebuild the visual system around clearer current rules.', 'The starting price includes an audit, one refreshed concept and a basic set of usage rules.'],
+        ['Brand application system', 'We apply an existing identity to core materials and establish consistent rules for future adaptations.', 'The basic package includes five agreed applications based on the existing identity.']
       ]
     },
     {
       key: 'web', title: 'Web design', image: '/assets/service-web.png', activeImage: '/assets/service-web-active.png',
       description: 'We design landing pages and multi-page websites, shaping the structure, user journey, interface and responsive states.',
       items: [
-        ['Landing page', 'A focused single-page website with a clear product story, purposeful content blocks and responsive layouts.'],
-        ['Multi-page website', 'A system of connected pages with consistent navigation, reusable components and a clear content structure.']
+        ['Landing page', 'A focused single-page website that explains the offer and guides users toward one clear action.', 'The starting price includes a structure of up to 8 sections, one key page design and its mobile layout.'],
+        ['Multi-page website', 'A system of connected pages with consistent navigation, reusable components and a clear content structure.', 'The starting price includes structure and design for up to 5 unique pages with mobile layouts.'],
+        ['Service or app interface', 'We design the user flow, key screens and states of a digital product.', 'The starting price includes one core flow and up to 8 key screens with a prototype.']
       ]
     },
     {
       key: 'social', title: 'Social media', image: '/assets/service-social.png',
       description: 'We create a recognizable profile and a repeatable content system that is easy to maintain and grow.',
       items: [
-        ['Social media identity', 'A cohesive profile system with avatar, covers, essential templates and rules for presenting visual content.'],
-        ['Single post', 'One publication designed for a specific task, platform and existing visual style.'],
-        ['Five-post system', 'A connected series of publications with consistent rhythm, composition and recognition.']
+        ['Profile identity system', 'A cohesive profile system with avatar, covers, essential templates and rules for presenting visual content.', 'The basic package includes an avatar, one cover, three post templates and concise usage rules.'],
+        ['Five-layout content system', 'A connected series of five publications with consistent rhythm, composition and recognition.', 'The basic package includes five ready-to-publish layouts for one platform.'],
+        ['Campaign design kit', 'A connected set of posts and formats built around one launch, product or event.', 'The basic package includes one concept and six adapted campaign layouts.']
       ]
     },
     {
       key: 'print', title: 'Print & advertising', image: '/assets/service-print.png',
       description: 'We prepare advertising, print and merchandise materials for their format, medium and production requirements.',
       items: [
-        ['Banner', 'A clear advertising composition adapted to the required size and placement.'],
-        ['Roll-up', 'A vertical exhibition layout designed to be read quickly from a distance and prepared for print.'],
-        ['Badge', 'A participant or staff badge system prepared for variable data and production.'],
-        ['Certificate / diploma', 'A precise formal layout prepared for print or digital delivery.'],
-        ['Sticker', 'Standalone artwork designed around the final shape, cut line and viewing scale.'],
-        ['Sticker pack, 6–8 pieces', 'A consistent series of thematically connected stickers.'],
-        ['Merchandise', 'Artwork adapted to the selected ready-made item and production requirements.'],
-        ['Notebook cover', 'Front and back cover design prepared for print.'],
-        ['Notebook with inner pages', 'A complete notebook system combining the cover and internal page layouts.'],
-        ['Vectorization', 'Careful conversion of raster artwork or objects into scalable vector graphics.']
+        ['Advertising layout', 'A standalone banner or creative with a clear hierarchy, prepared for one specific placement.', 'The basic package includes one layout, one size, production-ready export and one revision round.'],
+        ['Print materials kit', 'A coherent production system for several items such as a roll-up, badge and certificate.', 'The starting price includes one visual direction and three agreed print items.'],
+        ['Merch layout series', 'We adapt one idea for apparel or merchandise and prepare production-ready files.', 'The starting price includes one concept and three merchandise items.']
       ]
     },
     {
       key: 'events', title: 'Events', event: true,
       description: 'We create an event identity and adapt it for communication, navigation, print and large production runs.',
       items: [
-        ['Large-run personalization', 'A series of layouts with variable names, numbers or other data while preserving one visual system.'],
-        ['Small event', 'A core event image and the essential set of materials for promotion and delivery.'],
-        ['Large event', 'An extended system for stage graphics, navigation, social media, handouts and print.']
+        ['Event visual system', 'A coherent event image adapted for promotion, navigation, stage graphics and key print materials.', 'The starting price includes one key visual and four core event applications.'],
+        ['Run personalization', 'A series of layouts with variable names, numbers or other data while preserving one visual system.', 'The starting price includes the template, data preparation and up to 50 personalized layouts.'],
+        ['Event navigation system', 'A clear system of signs, zones and information surfaces designed in the event style.', 'The starting price includes a navigation scheme and up to six applications.']
       ]
     },
     {
       key: 'motion', title: 'Motion design', image: '/assets/service-motion.png',
       description: 'We add motion to advertising and visual communication while preserving the project’s character and rules.',
       items: [
-        ['Short advertising creative', 'A concise animation for ads, social posts or digital placement with a fast, clear message.'],
-        ['Animated edit', 'A finished video assembled from supplied materials with titles, transitions and graphic accents.']
+        ['Motion creative up to 10 seconds', 'A concise animation for ads, social posts or digital placement with a fast, clear message.', 'The starting price includes one narrative beat, basic 2D motion and one export format.'],
+        ['Animated edit up to 60 seconds', 'A finished video assembled from supplied materials with titles, transitions and graphic accents.', 'The starting price includes editing supplied media, titles and basic sound work.']
       ]
     }
   ];
   const serviceData = isEnglish ? enServiceData : ruServiceData;
+  const serviceOfferCopy = isEnglish ? {
+    full: 'Full package', base: 'Basic package', scope: 'Project scope', details: 'Expanded settings',
+    included: 'included', optional: 'optional', choose: 'choose a package', total: 'Total', continue: 'Continue',
+    individual: 'on request', close: 'Close', chooseOffer: 'Choose a service'
+  } : {
+    full: 'Полный пакет', base: 'Базовый пакет', scope: 'Состав проекта', details: 'Расширенные настройки',
+    included: 'включено', optional: 'дополнительно', choose: 'выберите пакет', total: 'Итого', continue: 'Продолжить',
+    individual: 'по запросу', close: 'Закрыть', chooseOffer: 'Выбрать услугу'
+  };
+  const serviceOfferPrices = {
+    branding: [
+      { base: '80 000 ₽', full: '140 000 ₽', variable: false },
+      { base: '110 000 ₽', full: '190 000 ₽', variable: true },
+      { base: '45 000 ₽', full: '75 000 ₽', variable: false }
+    ],
+    web: [
+      { base: '55 000 ₽', full: '90 000 ₽', variable: true },
+      { base: '90 000 ₽', full: '160 000 ₽', variable: true },
+      { base: '75 000 ₽', full: '140 000 ₽', variable: true }
+    ],
+    social: [
+      { base: '18 000 ₽', full: '32 000 ₽', variable: false },
+      { base: '14 000 ₽', full: '24 000 ₽', variable: false },
+      { base: '24 000 ₽', full: '40 000 ₽', variable: false }
+    ],
+    print: [
+      { base: '5 000 ₽', full: '9 000 ₽', variable: false },
+      { base: '15 000 ₽', full: '30 000 ₽', variable: true },
+      { base: '20 000 ₽', full: '40 000 ₽', variable: true }
+    ],
+    events: [
+      { base: '60 000 ₽', full: '110 000 ₽', variable: true },
+      { base: '12 000 ₽', full: '25 000 ₽', variable: true },
+      { base: '25 000 ₽', full: '50 000 ₽', variable: true }
+    ],
+    motion: [
+      { base: '15 000 ₽', full: '30 000 ₽', variable: true },
+      { base: '30 000 ₽', full: '55 000 ₽', variable: true }
+    ]
+  };
+  const serviceOfferMeta = isEnglish ? {
+    branding: {
+      tagline: 'A recognizable brand image',
+      scope: ['Brief and technical assignment', 'Competitor review', 'Concept and presentation', 'One revision round'],
+      extras: ['Second concept', 'Extended research', 'Additional revisions', 'Usage guidelines']
+    },
+    web: {
+      tagline: 'A website that leads to action',
+      scope: ['Brief and page structure', 'Visual direction', 'Key desktop layouts', 'One revision round'],
+      extras: ['Responsive mobile layouts', 'Additional screens', 'Clickable prototype', 'Interface guidelines']
+    },
+    social: {
+      tagline: 'A consistent visual communication system',
+      scope: ['Brief and content tasks', 'Visual direction', 'Selected layouts', 'Publication-ready files'],
+      extras: ['Reusable templates', 'Additional formats', 'Content style rules', 'Platform adaptations']
+    },
+    print: {
+      tagline: 'Layouts ready for digital and production',
+      scope: ['Technical requirements', 'One visual direction', 'Selected layout', 'Production-ready files'],
+      extras: ['Additional format', 'Production adaptation', 'Preflight check', 'Additional revisions']
+    },
+    events: {
+      tagline: 'One coherent image for the event',
+      scope: ['Brief and event context', 'Visual concept', 'Core media set', 'Print and digital files'],
+      extras: ['Extended media system', 'Navigation materials', 'Social media adaptations', 'Personalization']
+    },
+    motion: {
+      tagline: 'Motion that keeps the brand character',
+      scope: ['Brief and scenario', 'Style frame', 'Animation or edit', 'Final export'],
+      extras: ['Additional version', 'Sound design', 'Format adaptations', 'Source files']
+    }
+  } : {
+    branding: {
+      tagline: 'Узнаваемый образ бренда',
+      scope: ['Бриф и техническое задание', 'Анализ конкурентов в нише', 'Концепция и презентация', 'Один круг правок'],
+      extras: ['Вторая концепция', 'Расширенный анализ', 'Дополнительные правки', 'Правила использования']
+    },
+    web: {
+      tagline: 'Сайт, который ведёт к действию',
+      scope: ['Бриф и структура страниц', 'Визуальное направление', 'Ключевые макеты для компьютера', 'Один круг правок'],
+      extras: ['Адаптив для мобильных', 'Дополнительные экраны', 'Кликабельный прототип', 'Правила интерфейса']
+    },
+    social: {
+      tagline: 'Система визуальной коммуникации',
+      scope: ['Бриф и задачи контента', 'Визуальное направление', 'Согласованные макеты', 'Файлы для публикации'],
+      extras: ['Редактируемые шаблоны', 'Дополнительные форматы', 'Правила подачи контента', 'Адаптации под площадки']
+    },
+    print: {
+      tagline: 'Макеты для digital и производства',
+      scope: ['Технические требования', 'Одно визуальное направление', 'Согласованный макет', 'Файлы для производства'],
+      extras: ['Дополнительный формат', 'Адаптация под производство', 'Проверка перед печатью', 'Дополнительные правки']
+    },
+    events: {
+      tagline: 'Цельный образ события',
+      scope: ['Бриф и контекст события', 'Визуальная концепция', 'Основной комплект носителей', 'Файлы для печати и digital'],
+      extras: ['Расширенная система носителей', 'Навигационные материалы', 'Адаптации для соцсетей', 'Персонализация']
+    },
+    motion: {
+      tagline: 'Движение в характере бренда',
+      scope: ['Бриф и сценарий', 'Стилевой кадр', 'Анимация или монтаж', 'Финальный экспорт'],
+      extras: ['Дополнительная версия', 'Работа со звуком', 'Адаптации форматов', 'Исходные файлы']
+    }
+  };
+  const priceToNumber = value => Number(String(value).replace(/\D/g, '') || 0);
+  const formatPriceValue = value => `${new Intl.NumberFormat('ru-RU').format(value)} ₽`;
+  const getExtraPrices = (basePrice, fullPrice, count) => {
+    if (basePrice === serviceOfferCopy.individual || fullPrice === serviceOfferCopy.individual) {
+      return Array.from({ length: count }, () => serviceOfferCopy.individual);
+    }
+    const difference = Math.max(0, priceToNumber(fullPrice) - priceToNumber(basePrice));
+    const baseExtraPrice = Math.floor(difference / count);
+    const remainder = difference - baseExtraPrice * count;
+    return Array.from({ length: count }, (_, index) => formatPriceValue(baseExtraPrice + (index < remainder ? 1 : 0)));
+  };
+  const getServiceOffers = service => service.items.map(([name, description, startNote], index) => {
+    const prices = serviceOfferPrices[service.key]?.[index] || { base: serviceOfferCopy.individual, full: serviceOfferCopy.individual, variable: true };
+    return {
+      name,
+      description,
+      startNote,
+      variable: prices.variable,
+      basePrice: prices.base,
+      fullPrice: prices.full,
+      extraPrices: getExtraPrices(prices.base, prices.full, serviceOfferMeta[service.key].extras.length)
+    };
+  });
   const pageCopy = isEnglish ? {
     servicesTitle: 'Services', more: 'details',
     studioKicker: 'NEWERZI / studio',
@@ -275,11 +389,11 @@
     ready: 'Готовое сообщение', platformAria: 'Площадка для связи', sendTelegram: 'Перейти в Telegram', copy: 'Скопировать текст', back: 'назад'
   };
   const briefServices = isEnglish ? [
-    ['branding', 'Branding'], ['web', 'Web design'], ['social', 'Social media'], ['other', 'Other'],
-    ['print', 'Print & advertising'], ['events', 'Events'], ['motion', 'Motion design']
+    ['branding', 'Branding'], ['web', 'Web design'], ['social', 'Social media'], ['print', 'Print & advertising'],
+    ['events', 'Events'], ['motion', 'Motion design'], ['other', 'Other']
   ] : [
-    ['branding', 'Брендинг'], ['web', 'Веб-дизайн'], ['social', 'Соцсети'], ['other', 'Другое'],
-    ['print', 'Печать и реклама'], ['events', 'Мероприятия'], ['motion', 'Моушн-дизайн']
+    ['branding', 'Брендинг'], ['web', 'Веб-дизайн'], ['social', 'Соцсети'], ['print', 'Печать и реклама'],
+    ['events', 'Мероприятия'], ['motion', 'Моушн-дизайн'], ['other', 'Другое']
   ];
   const deadlineOptions = isEnglish ? [
     ['1–3 days', '1–3 days'], ['1–2 weeks', '1–2 weeks'], ['1 month', '1 month']
@@ -333,11 +447,16 @@
           <div class="online-calendar" id="online-calendar" data-calendar hidden>
             <div class="online-calendar-head">
               <button type="button" data-calendar-prev aria-label="${isEnglish ? 'Previous month' : 'Предыдущий месяц'}"><span aria-hidden="true"></span></button>
-              <p data-calendar-title aria-live="polite"></p>
+              <button class="online-calendar-title" type="button" data-calendar-title aria-expanded="false" aria-controls="online-calendar-months"></button>
               <button type="button" data-calendar-next aria-label="${isEnglish ? 'Next month' : 'Следующий месяц'}"><span aria-hidden="true"></span></button>
             </div>
+            <div class="online-calendar-months" id="online-calendar-months" data-calendar-months role="grid" hidden></div>
             <div class="online-calendar-weekdays" aria-hidden="true"></div>
             <div class="online-calendar-days" role="grid" aria-label="${briefCopy.dateAria}"></div>
+            <div class="online-calendar-footer">
+              <button type="button" data-calendar-reset>${isEnglish ? 'Reset' : 'Сбросить'}</button>
+              <button type="button" data-calendar-today>${isEnglish ? 'Today' : 'Сегодня'}</button>
+            </div>
           </div>
         </div>
       </div></div>
@@ -363,50 +482,198 @@
     }
   }
 
+  let customServiceSelection = null;
   const dialog = document.createElement('dialog');
   dialog.className = 'online-service-dialog';
   dialog.setAttribute('aria-labelledby', 'online-service-dialog-title');
   dialog.innerHTML = `
     <div class="online-service-dialog-inner">
-      <span class="online-service-dialog-index"></span>
-      <div class="online-service-dialog-copy">
-        <h3 id="online-service-dialog-title"></h3>
-        <p class="online-service-dialog-lead"></p>
-        <div class="online-service-subcategories"></div>
+      <div class="online-service-dialog-head">
+        <p><strong id="online-service-dialog-title"></strong><span class="online-service-dialog-tagline"></span></p>
+        <button class="online-service-dialog-close" type="button" aria-label="${serviceOfferCopy.close}"><span></span><span></span></button>
       </div>
-      <button class="online-service-dialog-close" type="button">${briefCopy.back}</button>
+      <div class="online-service-offers-grid"></div>
+      <div class="online-service-selection" hidden>
+        <p><span>${serviceOfferCopy.total}</span><strong></strong></p>
+        <button class="online-service-continue" type="button">${serviceOfferCopy.continue}<span aria-hidden="true">→</span></button>
+      </div>
     </div>`;
   document.body.append(dialog);
   const customCursor = document.querySelector('#cursor');
+  let lastServiceTrigger = null;
+  const serviceDialogState = { service: null, selections: {}, details: {}, extras: {} };
+  const formatOfferPrice = (value, variable = false) => {
+    if (value === serviceOfferCopy.individual || !variable) return value;
+    return `${isEnglish ? 'from' : 'от'} ${value}`;
+  };
+  const getOfferSelectionPrice = (offer, offerIndex, packageKey) => {
+    if (packageKey === 'full') return offer.fullPrice;
+    if (offer.basePrice === serviceOfferCopy.individual) return serviceOfferCopy.individual;
+    const selectedExtras = serviceDialogState.extras[offerIndex] || [];
+    const activeExtraPrices = offer.extraPrices.filter((price, index) => selectedExtras[index]);
+    if (activeExtraPrices.includes(serviceOfferCopy.individual)) return serviceOfferCopy.individual;
+    return formatPriceValue(priceToNumber(offer.basePrice) + activeExtraPrices.reduce((sum, price) => sum + priceToNumber(price), 0));
+  };
+  const getServiceSelectionSnapshot = () => {
+    const service = serviceDialogState.service;
+    if (!service) return null;
+    const offers = getServiceOffers(service);
+    const meta = serviceOfferMeta[service.key];
+    const items = Object.entries(serviceDialogState.selections)
+      .filter(([, packageKey]) => packageKey)
+      .map(([offerIndexValue, packageKey]) => {
+        const offerIndex = Number(offerIndexValue);
+        const offer = offers[offerIndex];
+        const selectedExtras = serviceDialogState.extras[offerIndex] || [];
+        const priceValue = getOfferSelectionPrice(offer, offerIndex, packageKey);
+        return {
+          name: offer.name,
+          packageKey,
+          packageName: packageKey === 'full' ? serviceOfferCopy.full : serviceOfferCopy.base,
+          price: formatOfferPrice(priceValue, offer.variable),
+          variable: offer.variable,
+          extras: meta.extras
+            .map((name, extraIndex) => ({ name, price: offer.extraPrices[extraIndex], selected: Boolean(selectedExtras[extraIndex]) }))
+            .filter(extra => extra.selected)
+        };
+      });
+    if (!items.length) return null;
+    const individual = items.some(item => item.price === serviceOfferCopy.individual);
+    const variable = items.some(item => item.variable);
+    const totalValue = formatPriceValue(items.reduce((sum, item) => sum + priceToNumber(item.price), 0));
+    return {
+      category: service.title,
+      items,
+      total: individual ? serviceOfferCopy.individual : formatOfferPrice(totalValue, variable)
+    };
+  };
+  const renderServiceDialog = () => {
+    const service = serviceDialogState.service;
+    if (!service) return;
+    const meta = serviceOfferMeta[service.key];
+    const offers = getServiceOffers(service);
+    dialog.querySelector('#online-service-dialog-title').textContent = service.title;
+    dialog.querySelector('.online-service-dialog-tagline').textContent = meta.tagline;
+    const offersGrid = dialog.querySelector('.online-service-offers-grid');
+    offersGrid.dataset.offerCount = String(offers.length);
+    offersGrid.innerHTML = offers.map((offer, offerIndex) => {
+      const selectedPackage = serviceDialogState.selections[offerIndex] || null;
+      const detailsOpen = Boolean(serviceDialogState.details[offerIndex]);
+      const selectedExtras = serviceDialogState.extras[offerIndex] || meta.extras.map(() => false);
+      const packageRow = (packageKey, name, price) => `
+        <button class="online-service-package" type="button" data-offer-index="${offerIndex}" data-service-package="${packageKey}" aria-pressed="${selectedPackage === packageKey}">
+          <span class="online-service-package-icon is-${packageKey}" aria-hidden="true"></span>
+          <span class="online-service-package-name">${name}</span>
+          <span class="online-service-package-price">${formatOfferPrice(price, offer.variable)}</span>
+          <span class="online-service-package-check" aria-hidden="true"></span>
+        </button>`;
+      const details = meta.extras.map((item, extraIndex) => {
+        const included = Boolean(selectedExtras[extraIndex]);
+        const extraPrice = offer.extraPrices[extraIndex];
+        const priceLabel = extraPrice === serviceOfferCopy.individual ? extraPrice : `+${extraPrice}`;
+        return `
+          <button class="online-service-extra ${included ? 'is-included' : ''}" type="button"
+            data-offer-index="${offerIndex}" data-extra-index="${extraIndex}" aria-pressed="${included}" ${selectedPackage ? '' : 'disabled'}>
+            <span aria-hidden="true"></span><strong>${item}</strong><small>${priceLabel}</small>
+          </button>`;
+      }).join('');
+      return `
+        <article class="online-service-offer-card" data-offer-card="${offerIndex}">
+          <h4><span class="online-service-offer-mark" aria-hidden="true"></span>${offerIndex + 1}. ${offer.name}</h4>
+          <p class="online-service-offer-description">${offer.description}</p>
+          <div class="online-service-packages" aria-label="${isEnglish ? 'Package' : 'Пакет'}">
+            ${packageRow('full', serviceOfferCopy.full, offer.fullPrice)}
+            ${packageRow('base', serviceOfferCopy.base, offer.basePrice)}
+          </div>
+          <p class="online-service-price-note">${offer.startNote}</p>
+          <div class="online-service-scope">
+            <p>${serviceOfferCopy.scope}</p>
+            <ul>${meta.scope.map(item => `<li>${item}</li>`).join('')}</ul>
+          </div>
+          <button class="online-service-details-toggle" type="button" data-details-index="${offerIndex}" aria-expanded="${detailsOpen}">
+            ${serviceOfferCopy.details}<span aria-hidden="true"></span>
+          </button>
+          <div class="online-service-details" ${detailsOpen ? '' : 'hidden'}>${details}</div>
+        </article>`;
+    }).join('');
+    const selectedOffers = Object.entries(serviceDialogState.selections).filter(([, packageKey]) => packageKey);
+    const selection = dialog.querySelector('.online-service-selection');
+    selection.hidden = selectedOffers.length === 0;
+    if (selectedOffers.length) {
+      selection.querySelector('strong').textContent = getServiceSelectionSnapshot().total;
+    }
+  };
 
   services.addEventListener('click', event => {
     const card = event.target.closest('[data-service-key]');
     if (!card) return;
     const service = serviceData.find(item => item.key === card.dataset.serviceKey);
     if (!service) return;
-    const index = serviceData.indexOf(service) + 1;
-    dialog.querySelector('.online-service-dialog-index').textContent = `${String(index).padStart(2, '0')} / ${String(serviceData.length).padStart(2, '0')}`;
-    dialog.querySelector('h3').textContent = service.title;
-    dialog.querySelector('.online-service-dialog-lead').textContent = service.description;
-    dialog.querySelector('.online-service-subcategories').innerHTML = service.items.map(([name, description], itemIndex) => `
-      <article class="online-service-subcategory">
-        <span>${String(itemIndex + 1).padStart(2, '0')}</span>
-        <h4>${name}</h4>
-        <p>${description}</p>
-      </article>`).join('');
+    Object.assign(serviceDialogState, { service, selections: {}, details: {}, extras: {} });
+    lastServiceTrigger = card;
+    renderServiceDialog();
     dialog.showModal();
     if (customCursor) dialog.append(customCursor);
     body.classList.add('service-dialog-open');
     body.style.overflow = 'hidden';
+    requestAnimationFrame(() => dialog.querySelector('.online-service-dialog-close')?.focus({ preventScroll: true }));
   });
 
-  const closeDialog = () => {
+  const closeDialog = (restoreFocus = true) => {
     if (dialog.open) dialog.close();
     if (customCursor) body.append(customCursor);
     body.classList.remove('service-dialog-open');
     body.style.overflow = '';
+    if (restoreFocus) requestAnimationFrame(() => lastServiceTrigger?.focus({ preventScroll: true }));
   };
   dialog.querySelector('.online-service-dialog-close').addEventListener('click', closeDialog);
+  dialog.querySelector('.online-service-offers-grid').addEventListener('click', event => {
+    const packageButton = event.target.closest('[data-service-package]');
+    if (packageButton) {
+      const offerIndex = Number(packageButton.dataset.offerIndex);
+      const nextPackage = packageButton.dataset.servicePackage;
+      const currentPackage = serviceDialogState.selections[offerIndex] || null;
+      if (nextPackage === 'full') {
+        const clearSelection = currentPackage === 'full';
+        serviceDialogState.selections[offerIndex] = clearSelection ? null : 'full';
+        serviceDialogState.extras[offerIndex] = serviceOfferMeta[serviceDialogState.service.key].extras.map(() => !clearSelection);
+      } else {
+        const clearSelection = currentPackage === 'base';
+        serviceDialogState.selections[offerIndex] = clearSelection ? null : 'base';
+        serviceDialogState.extras[offerIndex] = serviceOfferMeta[serviceDialogState.service.key].extras.map(() => false);
+      }
+      renderServiceDialog();
+      dialog.querySelector(`[data-offer-index="${offerIndex}"][data-service-package="${nextPackage}"]`)?.focus({ preventScroll: true });
+      return;
+    }
+    const extraButton = event.target.closest('[data-extra-index]');
+    if (extraButton && !extraButton.disabled) {
+      const offerIndex = Number(extraButton.dataset.offerIndex);
+      const extraIndex = Number(extraButton.dataset.extraIndex);
+      const extrasCount = serviceOfferMeta[serviceDialogState.service.key].extras.length;
+      const selectedExtras = serviceDialogState.extras[offerIndex] || Array.from({ length: extrasCount }, () => false);
+      selectedExtras[extraIndex] = !selectedExtras[extraIndex];
+      serviceDialogState.extras[offerIndex] = selectedExtras;
+      serviceDialogState.selections[offerIndex] = selectedExtras.every(Boolean) ? 'full' : 'base';
+      renderServiceDialog();
+      dialog.querySelector(`[data-offer-index="${offerIndex}"][data-extra-index="${extraIndex}"]`)?.focus({ preventScroll: true });
+      return;
+    }
+    const detailsButton = event.target.closest('[data-details-index]');
+    if (!detailsButton) return;
+    const offerIndex = Number(detailsButton.dataset.detailsIndex);
+    serviceDialogState.details[offerIndex] = !serviceDialogState.details[offerIndex];
+    renderServiceDialog();
+    dialog.querySelector(`[data-details-index="${offerIndex}"]`)?.focus({ preventScroll: true });
+  });
+  dialog.querySelector('.online-service-continue').addEventListener('click', () => {
+    customServiceSelection = getServiceSelectionSnapshot();
+    const briefService = brief.querySelector('[data-brief-service="other"]');
+    if (briefService?.getAttribute('aria-pressed') !== 'true') briefService?.click();
+    else updateMessage();
+    closeDialog(false);
+    brief.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+  });
   dialog.addEventListener('cancel', event => { event.preventDefault(); closeDialog(); });
   dialog.addEventListener('click', event => { if (event.target === dialog) closeDialog(); });
 
@@ -494,7 +761,7 @@
         moving = false;
       };
       if (reducedMotion.matches) requestAnimationFrame(finish);
-      else setTimeout(finish, 300);
+      else setTimeout(finish, 230);
     };
 
     prev?.addEventListener('click', () => moveDeck(-1));
@@ -538,6 +805,8 @@
   const calendarTitle = brief.querySelector('[data-calendar-title]');
   const calendarWeekdays = brief.querySelector('.online-calendar-weekdays');
   const calendarDays = brief.querySelector('.online-calendar-days');
+  const calendarMonths = brief.querySelector('[data-calendar-months]');
+  const calendarFooter = brief.querySelector('.online-calendar-footer');
   document.body.append(calendar);
   const send = brief.querySelector('[data-send-link]');
   const platformNote = brief.querySelector('[data-platform-note]');
@@ -554,13 +823,32 @@
   };
 
   const buildMessage = () => {
-    const servicesList = [...chosenServices].map(key => serviceNames[key]);
+    const servicesList = [...chosenServices]
+      .filter(key => key !== 'other' || !customServiceSelection)
+      .map(key => serviceNames[key]);
     const project = projectText.value.trim();
     const budgetValue = budget.value.trim();
     const deadlineValue = deadline === 'date' ? formatDate(dateInput.value) : deadline;
-    if (!servicesList.length && !project && !budgetValue && !deadlineValue) return neutralMessage;
+    if (!servicesList.length && !customServiceSelection && !project && !budgetValue && !deadlineValue) return neutralMessage;
     const lines = [isEnglish ? 'Hello! I would like to discuss design for my project.' : 'Здравствуйте! Хочу обсудить дизайн для своего проекта.'];
     if (servicesList.length) lines.push(isEnglish ? `Services of interest: ${servicesList.join(', ')}.` : `Интересуют услуги: ${servicesList.join(', ')}.`);
+    if (customServiceSelection) {
+      lines.push(isEnglish
+        ? `Individual selection in “${customServiceSelection.category}”:`
+        : `Индивидуальный выбор в разделе «${customServiceSelection.category}»:`);
+      customServiceSelection.items.forEach(item => {
+        lines.push(`— ${item.name}: ${item.packageName.toLowerCase()} — ${item.price}.`);
+        if (item.extras.length) {
+          const extras = item.extras.map(extra => `${extra.name} (${extra.price === serviceOfferCopy.individual ? extra.price : `+${extra.price}`})`).join(', ');
+          lines.push(isEnglish
+            ? `${item.packageKey === 'full' ? 'Included' : 'Add-ons'}: ${extras}.`
+            : `${item.packageKey === 'full' ? 'Включено' : 'Дополнительно'}: ${extras}.`);
+        }
+      });
+      lines.push(isEnglish
+        ? `Estimated total: ${customServiceSelection.total}.`
+        : `Предварительный итог: ${customServiceSelection.total}.`);
+    }
     if (project) lines.push(isEnglish ? `About the project: ${project}` : `Немного о проекте: ${project}`);
     if (budgetValue) lines.push(isEnglish ? `Budget guide: ${budgetValue} RUB.` : `Ориентир по бюджету: ${budgetValue} ₽.`);
     if (deadlineValue) lines.push(isEnglish ? `Preferred deadline: ${deadlineValue}.` : `Желаемый срок: ${deadlineValue}.`);
@@ -604,6 +892,7 @@
       const active = button.getAttribute('aria-pressed') === 'true';
       button.setAttribute('aria-pressed', String(!active));
       if (active) chosenServices.delete(key); else chosenServices.add(key);
+      if (key === 'other' && active) customServiceSelection = null;
       updateMessage();
     });
   });
@@ -626,6 +915,7 @@
   const today = new Date();
   today.setHours(0, 0, 0, 0);
   let calendarMonth = new Date(today.getFullYear(), today.getMonth(), 1);
+  let monthPickerOpen = false;
   const toIsoDate = value => {
     const year = value.getFullYear();
     const month = String(value.getMonth() + 1).padStart(2, '0');
@@ -634,6 +924,8 @@
   };
   const closeCalendar = () => {
     calendar.hidden = true;
+    monthPickerOpen = false;
+    calendarTitle.setAttribute('aria-expanded', 'false');
     dateButton.setAttribute('aria-expanded', 'false');
   };
   const placeCalendar = (ensureVisible = false) => {
@@ -656,23 +948,42 @@
   };
   const renderCalendar = () => {
     const locale = isEnglish ? 'en-US' : 'ru-RU';
-    calendarTitle.textContent = new Intl.DateTimeFormat(locale, { month: 'long', year: 'numeric' }).format(calendarMonth);
-    calendarWeekdays.innerHTML = (isEnglish ? ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'] : ['пн', 'вт', 'ср', 'чт', 'пт', 'сб', 'вс'])
-      .map(day => `<span>${day}</span>`).join('');
     const year = calendarMonth.getFullYear();
     const month = calendarMonth.getMonth();
+    const monthName = new Intl.DateTimeFormat(locale, { month: 'long' }).format(calendarMonth);
+    calendarTitle.textContent = monthPickerOpen ? String(year) : `${monthName} ${year}`;
+    calendarTitle.setAttribute('aria-expanded', String(monthPickerOpen));
+    calendarMonths.hidden = !monthPickerOpen;
+    calendarWeekdays.hidden = monthPickerOpen;
+    calendarDays.hidden = monthPickerOpen;
+    calendarFooter.hidden = monthPickerOpen;
+    if (monthPickerOpen) {
+      calendarMonths.innerHTML = Array.from({ length: 12 }, (_, index) => {
+        const value = new Date(year, index, 1);
+        const label = new Intl.DateTimeFormat(locale, { month: 'long' }).format(value);
+        const monthEnd = new Date(year, index + 1, 0, 23, 59, 59, 999);
+        const isPast = monthEnd < today;
+        const isCurrent = year === today.getFullYear() && index === today.getMonth();
+        const isShown = index === month;
+        const state = [isCurrent ? 'is-current' : '', isShown ? 'is-shown' : ''].filter(Boolean).join(' ');
+        return `<button type="button" role="gridcell" data-calendar-month="${index}" class="${state}" ${isPast ? 'disabled' : ''}>${label}</button>`;
+      }).join('');
+      return;
+    }
+    calendarWeekdays.innerHTML = (isEnglish ? ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'] : ['пн', 'вт', 'ср', 'чт', 'пт', 'сб', 'вс'])
+      .map(day => `<span>${day}</span>`).join('');
     const firstWeekday = (new Date(year, month, 1).getDay() + 6) % 7;
-    const daysInMonth = new Date(year, month + 1, 0).getDate();
     const cells = [];
-    for (let index = 0; index < firstWeekday; index += 1) cells.push('<span class="is-empty" aria-hidden="true"></span>');
-    for (let day = 1; day <= daysInMonth; day += 1) {
-      const date = new Date(year, month, day);
+    const gridStart = new Date(year, month, 1 - firstWeekday);
+    for (let index = 0; index < 42; index += 1) {
+      const date = new Date(gridStart.getFullYear(), gridStart.getMonth(), gridStart.getDate() + index);
       const iso = toIsoDate(date);
       const isToday = date.getTime() === today.getTime();
       const isSelected = dateInput.value === iso;
       const isPast = date < today;
-      const state = [isToday ? 'is-today' : '', isSelected ? 'is-selected' : ''].filter(Boolean).join(' ');
-      cells.push(`<button type="button" role="gridcell" data-calendar-date="${iso}" class="${state}" ${isPast ? 'disabled' : ''} aria-label="${new Intl.DateTimeFormat(locale, { day: 'numeric', month: 'long', year: 'numeric' }).format(date)}" aria-selected="${isSelected}">${day}</button>`);
+      const isOutside = date.getMonth() !== month;
+      const state = [isToday ? 'is-today' : '', isSelected ? 'is-selected' : '', isOutside ? 'is-outside' : ''].filter(Boolean).join(' ');
+      cells.push(`<button type="button" role="gridcell" data-calendar-date="${iso}" class="${state}" ${isPast ? 'disabled' : ''} aria-label="${new Intl.DateTimeFormat(locale, { day: 'numeric', month: 'long', year: 'numeric' }).format(date)}" aria-selected="${isSelected}">${date.getDate()}</button>`);
     }
     calendarDays.innerHTML = cells.join('');
   };
@@ -691,7 +1002,21 @@
       const value = button.dataset.deadline;
       const active = button.getAttribute('aria-pressed') === 'true';
       if (active) {
-        resetDeadline();
+        if (value !== 'date') {
+          resetDeadline();
+          return;
+        }
+        const shouldOpen = calendar.hidden;
+        if (!shouldOpen) {
+          closeCalendar();
+          return;
+        }
+        calendar.hidden = false;
+        monthPickerOpen = false;
+        dateButton.setAttribute('aria-expanded', 'true');
+        calendarMonth = dateInput.value ? new Date(`${dateInput.value}T00:00:00`) : new Date(today.getFullYear(), today.getMonth(), 1);
+        renderCalendar();
+        placeCalendar(true);
         return;
       }
       deadline = value;
@@ -704,6 +1029,7 @@
       updateMessage();
       if (value === 'date') {
         calendar.hidden = false;
+        monthPickerOpen = false;
         dateButton.setAttribute('aria-expanded', 'true');
         calendarMonth = dateInput.value ? new Date(`${dateInput.value}T00:00:00`) : new Date(today.getFullYear(), today.getMonth(), 1);
         renderCalendar();
@@ -712,23 +1038,52 @@
     });
   });
   calendar.querySelector('[data-calendar-prev]').addEventListener('click', () => {
-    calendarMonth = new Date(calendarMonth.getFullYear(), calendarMonth.getMonth() - 1, 1);
+    calendarMonth = monthPickerOpen
+      ? new Date(calendarMonth.getFullYear() - 1, calendarMonth.getMonth(), 1)
+      : new Date(calendarMonth.getFullYear(), calendarMonth.getMonth() - 1, 1);
     renderCalendar();
+    requestAnimationFrame(() => placeCalendar(true));
   });
   calendar.querySelector('[data-calendar-next]').addEventListener('click', () => {
-    calendarMonth = new Date(calendarMonth.getFullYear(), calendarMonth.getMonth() + 1, 1);
+    calendarMonth = monthPickerOpen
+      ? new Date(calendarMonth.getFullYear() + 1, calendarMonth.getMonth(), 1)
+      : new Date(calendarMonth.getFullYear(), calendarMonth.getMonth() + 1, 1);
     renderCalendar();
+    requestAnimationFrame(() => placeCalendar(true));
   });
-  calendarDays.addEventListener('click', event => {
-    const day = event.target.closest('[data-calendar-date]');
-    if (!day || day.disabled) return;
-    dateInput.value = day.dataset.calendarDate;
+  calendarTitle.addEventListener('click', () => {
+    monthPickerOpen = !monthPickerOpen;
+    renderCalendar();
+    requestAnimationFrame(() => placeCalendar(true));
+  });
+  calendarMonths.addEventListener('click', event => {
+    const month = event.target.closest('[data-calendar-month]');
+    if (!month || month.disabled) return;
+    calendarMonth = new Date(calendarMonth.getFullYear(), Number(month.dataset.calendarMonth), 1);
+    monthPickerOpen = false;
+    renderCalendar();
+    requestAnimationFrame(() => placeCalendar(true));
+  });
+  const selectCalendarDate = value => {
+    dateInput.value = value;
     deadline = 'date';
-    dateLabel.textContent = formatDate(dateInput.value);
+    dateLabel.textContent = formatDate(value);
     deadlineButtons.forEach(item => item.setAttribute('aria-pressed', String(item.dataset.deadline === 'date')));
     renderCalendar();
     closeCalendar();
     updateMessage();
+  };
+  calendarDays.addEventListener('click', event => {
+    const day = event.target.closest('[data-calendar-date]');
+    if (!day || day.disabled) return;
+    selectCalendarDate(day.dataset.calendarDate);
+  });
+  calendar.querySelector('[data-calendar-reset]').addEventListener('click', resetDeadline);
+  calendar.querySelector('[data-calendar-today]').addEventListener('click', () => {
+    calendarMonth = new Date(today.getFullYear(), today.getMonth(), 1);
+    monthPickerOpen = false;
+    renderCalendar();
+    requestAnimationFrame(() => placeCalendar(true));
   });
   document.addEventListener('click', event => {
     if (calendar.hidden || calendar.contains(event.target) || dateButton.contains(event.target)) return;
