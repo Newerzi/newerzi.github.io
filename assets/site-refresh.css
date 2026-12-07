@@ -49,8 +49,7 @@ body {
   inset: 0 0 auto;
   z-index: 69;
   width: 100%;
-  /* The transparent tail keeps Chromium's backdrop surface edge out of view. */
-  height: calc(var(--header) + 72px);
+  height: 194px;
   overflow: visible;
   pointer-events: none;
   background: transparent;
@@ -60,36 +59,17 @@ body {
   isolation: isolate;
 }
 
-.header-glass::after {
-  content: "";
-  position: absolute;
-  inset: 0 -24px auto;
-  z-index: 3;
-  height: calc(var(--header) + 38px);
-  pointer-events: none;
-  background: linear-gradient(
-    to bottom,
-    rgb(0 0 0 / .11) 0,
-    rgb(0 0 0 / .055) var(--glass-tint-mid, 48px),
-    transparent var(--glass-fade-end, 96px),
-    transparent 100%
-  );
-}
-
 .header-glass-layer {
   position: absolute;
-  inset: 0 -24px;
+  inset: 0;
   pointer-events: none;
-  background: rgb(255 255 255 / 0.001);
+  background: transparent;
   -webkit-mask-image: var(--glass-mask);
   mask-image: var(--glass-mask);
   -webkit-mask-repeat: no-repeat;
   mask-repeat: no-repeat;
   -webkit-backdrop-filter: blur(var(--glass-blur));
   backdrop-filter: blur(var(--glass-blur));
-  transform: translateZ(0);
-  backface-visibility: hidden;
-  will-change: backdrop-filter;
 }
 
 .header-glass {
