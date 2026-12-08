@@ -43,7 +43,6 @@
       key: 'print', title: 'Печать и реклама', image: '/assets/service-print.png',
       description: 'Готовим рекламные, печатные и сувенирные материалы с учётом формата, носителя и технических требований производства.',
       items: [
-        ['Рекламный макет', 'Собираем самостоятельный баннер или креатив с ясной иерархией под конкретную площадку размещения.', 'Базовый комплект: один макет, один размер, подготовка к размещению и один круг правок.'],
         ['Комплект печатных материалов', 'Объединяем несколько носителей — например ролл-ап, бейдж и сертификат — в одну производственную систему.', 'Стартовая цена включает визуальное направление и три согласованных печатных носителя.'],
         ['Серия макетов для мерча', 'Адаптируем идею под одежду или сувенирную продукцию и готовим файлы для производства.', 'Стартовая цена включает одну концепцию и три позиции мерча.']
       ]
@@ -99,7 +98,6 @@
       key: 'print', title: 'Print & advertising', image: '/assets/service-print.png',
       description: 'We prepare advertising, print and merchandise materials for their format, medium and production requirements.',
       items: [
-        ['Advertising layout', 'A standalone banner or creative with a clear hierarchy, prepared for one specific placement.', 'The basic package includes one layout, one size, production-ready export and one revision round.'],
         ['Print materials kit', 'A coherent production system for several items such as a roll-up, badge and certificate.', 'The starting price includes one visual direction and three agreed print items.'],
         ['Merch layout series', 'We adapt one idea for apparel or merchandise and prepare production-ready files.', 'The starting price includes one concept and three merchandise items.']
       ]
@@ -134,32 +132,31 @@
   };
   const serviceOfferPrices = {
     branding: [
-      { base: '80 000 ₽', full: '140 000 ₽', variable: false },
-      { base: '110 000 ₽', full: '190 000 ₽', variable: true },
+      { base: '90 000 ₽', full: '150 000 ₽', variable: false },
+      { base: '60 000 ₽', full: '180 000 ₽', variable: true },
       { base: '45 000 ₽', full: '75 000 ₽', variable: false }
     ],
     web: [
-      { base: '55 000 ₽', full: '90 000 ₽', variable: true },
-      { base: '90 000 ₽', full: '160 000 ₽', variable: true },
+      { base: '80 000 ₽', full: '130 000 ₽', variable: true },
+      { base: '160 000 ₽', full: '250 000 ₽', variable: true },
       { base: '75 000 ₽', full: '140 000 ₽', variable: true }
     ],
     social: [
-      { base: '18 000 ₽', full: '32 000 ₽', variable: false },
+      { base: '20 000 ₽', full: '35 000 ₽', variable: false },
       { base: '14 000 ₽', full: '24 000 ₽', variable: false },
       { base: '24 000 ₽', full: '40 000 ₽', variable: false }
     ],
     print: [
-      { base: '5 000 ₽', full: '9 000 ₽', variable: false },
-      { base: '15 000 ₽', full: '30 000 ₽', variable: true },
-      { base: '20 000 ₽', full: '40 000 ₽', variable: true }
+      { base: '10 000 ₽', full: '25 000 ₽', variable: true },
+      { base: '15 000 ₽', full: '30 000 ₽', variable: true }
     ],
     events: [
-      { base: '60 000 ₽', full: '110 000 ₽', variable: true },
+      { base: '50 000 ₽', full: '90 000 ₽', variable: true },
       { base: '12 000 ₽', full: '25 000 ₽', variable: true },
       { base: '25 000 ₽', full: '50 000 ₽', variable: true }
     ],
     motion: [
-      { base: '15 000 ₽', full: '30 000 ₽', variable: true },
+      { base: '25 000 ₽', full: '50 000 ₽', variable: true },
       { base: '30 000 ₽', full: '55 000 ₽', variable: true }
     ]
   };
