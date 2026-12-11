@@ -74,13 +74,15 @@ body {
 
 .header-glass {
   opacity: 0;
-  visibility: hidden;
-  transition: opacity .24s ease, visibility .24s ease;
+  transition: opacity .7s cubic-bezier(.22, 1, .36, 1);
 }
 
 .header-glass.active {
   opacity: 1;
-  visibility: visible;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .header-glass { transition-duration: .01ms; }
 }
 
 .menu-visible .header.scrolled {

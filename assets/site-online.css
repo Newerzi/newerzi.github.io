@@ -294,9 +294,8 @@ body.cursor-shown.service-dialog-open .online-service-dialog * { cursor: none !i
 body.home-modern-v3 .online-service-dialog > .cursor { z-index: 20; }
 body.cursor-shown .online-date { cursor: none !important; }
 
-/* About and process are intentionally quieter than the Figma-authored blocks. */
+/* About and FAQ keep the same quiet rhythm as the surrounding sections. */
 body.home-modern-v3 .online-studio,
-body.home-modern-v3 .online-process,
 body.home-modern-v3 .online-faq { border-top: 1px solid var(--online-line); }
 
 body.home-modern-v3 .online-studio {
@@ -306,9 +305,7 @@ body.home-modern-v3 .online-studio {
 }
 
 body.home-modern-v3 .online-studio-intro { position: sticky; top: 118px; align-self: start; }
-body.home-modern-v3 .online-kicker { margin: 0 0 20px; color: #747474; font: 500 13px/1 Manrope, Arial, sans-serif; text-transform: uppercase; letter-spacing: .08em; }
 body.home-modern-v3 .online-studio h2,
-body.home-modern-v3 .online-process h2,
 body.home-modern-v3 .online-faq h2,
 body.home-modern-v3 .online-brief h2 {
   margin: 0;
@@ -330,23 +327,7 @@ body.home-modern-v3 .online-studio-item > span { color: #777; font: 500 13px/1 M
 body.home-modern-v3 .online-studio-item h3 { margin: 0 0 18px; font: 500 clamp(28px, 3vw, 54px)/.98 Manrope, Arial, sans-serif; letter-spacing: -.05em; }
 body.home-modern-v3 .online-studio-item p { max-width: 700px; margin: 0; color: #8f8f8f; font: 400 clamp(16px, 1.18vw, 21px)/1.42 Manrope, Arial, sans-serif; }
 
-body.home-modern-v3 .online-process-head,
-body.home-modern-v3 .online-faq-head { display: grid; grid-template-columns: minmax(220px, .7fr) minmax(0, 1.5fr); gap: 8vw; margin-bottom: clamp(48px, 7vw, 120px); }
-body.home-modern-v3 .online-process-list { display: grid; grid-template-columns: 1fr; border-top: 1px solid var(--online-line); }
-body.home-modern-v3 .online-process-step {
-  display: grid;
-  grid-template-columns: 72px minmax(220px,.72fr) minmax(0,1.28fr);
-  align-items: start;
-  gap: clamp(20px, 3vw, 56px);
-  min-height: 0;
-  padding: clamp(28px, 3vw, 52px) 0;
-  border-bottom: 1px solid var(--online-line);
-}
-body.home-modern-v3 .online-process-step span { color: #6f6f6f; font: 500 13px/1 Manrope, Arial, sans-serif; }
-body.home-modern-v3 .online-process-step > div { display: contents; }
-body.home-modern-v3 .online-process-step h3 { margin: 0; font: 500 clamp(27px, 2.7vw, 48px)/.98 Manrope, Arial, sans-serif; letter-spacing: -.05em; }
-body.home-modern-v3 .online-process-step p { max-width: 680px; margin: 0; color: #aaa; font: 400 clamp(16px, 1.18vw, 21px)/1.42 Manrope, Arial, sans-serif; }
-body.home-modern-v3 .online-process-step small { display: block; grid-column: 3; margin-top: -22px; color: #5f5f5f; font: 400 12px/1.25 Manrope, Arial, sans-serif; }
+body.home-modern-v3 .online-faq-head { margin-bottom: clamp(48px, 7vw, 120px); }
 
 /* Review cards are a bottom-anchored three-card deck, not a horizontal track. */
 body.home-modern-v3 .home-reviews-v5 { padding: clamp(78px, 7vw, 128px) 7% clamp(96px, 9vw, 160px); background: var(--online-bg); }
@@ -794,7 +775,6 @@ body.home-modern-v3 :where(a, button, input, textarea):focus-visible {
   body.home-modern-v3 .online-service-offers-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   body.home-modern-v3 .online-studio { grid-template-columns: 1fr; }
   body.home-modern-v3 .online-studio-intro { position: static; }
-  body.home-modern-v3 .online-process-list { grid-template-columns: 1fr; }
   body.home-modern-v3 .online-review-card { grid-template-columns: minmax(190px, .6fr) minmax(0, 1.4fr); }
   body.home-modern-v3 .home-reviews-v5__head {
     align-items: center;
@@ -828,14 +808,6 @@ body.home-modern-v3 :where(a, button, input, textarea):focus-visible {
   body.home-modern-v3 .online-service-meta { font-size: 19px; }
   body.home-modern-v3 .online-service-more { font-size: 17px; }
   body.home-modern-v3 .online-studio-item { grid-template-columns: 42px minmax(0, 1fr); gap: 14px; min-height: 0; }
-  body.home-modern-v3 .online-process-head,
-  body.home-modern-v3 .online-faq-head { grid-template-columns: 1fr; gap: 22px; }
-  body.home-modern-v3 .online-process-list { grid-template-columns: 1fr; }
-  body.home-modern-v3 .online-process-step,
-  body.home-modern-v3 .online-process-step + .online-process-step { grid-template-columns: 42px minmax(0,1fr); gap: 18px; min-height: 0; padding: 26px 0 34px; border-right: 0; border-bottom: 1px solid var(--online-line); }
-  body.home-modern-v3 .online-process-step h3 { margin: 0; }
-  body.home-modern-v3 .online-process-step p,
-  body.home-modern-v3 .online-process-step small { grid-column: 2; margin-top: 0; }
   body.home-modern-v3 .home-reviews-v5 { padding-inline: 4.5%; }
   body.home-modern-v3 .home-reviews-v5__head { gap: 12px; margin-bottom: 48px; }
   body.home-modern-v3 .home-reviews-v5__head h2 { font-size: clamp(25px, 6.8vw, 34px); }

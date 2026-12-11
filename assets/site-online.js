@@ -248,26 +248,15 @@
   });
   const pageCopy = isEnglish ? {
     servicesTitle: 'Services', more: 'details',
-    studioKicker: 'NEWERZI / studio',
     studioTitle: 'Visual design brings the project together.',
-    studioLead: 'NEWERZI is an independent visual systems studio. We help projects look and speak consistently — from the first image and identity to websites, social media, advertising and motion.',
+    studioLead: 'We help projects find their visual language and use it wherever people meet the brand.',
     studioItems: [
-      ['Meaning comes first', 'We clarify what the project offers, who it serves and what impression it should leave. The visual direction grows from the task rather than a passing trend.'],
-      ['One recognizable language', 'Typography, color, composition, imagery and motion work together so the project feels equally confident across different media.'],
-      ['A system, not a single layout', 'Rules and states are considered in advance, making the design easier to extend without losing its character.'],
-      ['A clear process', 'We explain the logic behind decisions and record the agreed direction. At every stage, it is clear what is ready and what comes next.'],
-      ['Materials built for real use', 'You receive production-ready files and practical rules so the result keeps working after launch.']
+      ['Understand the task first', 'We learn what you do, who it is for and what people should feel. Then we find a visual answer.'],
+      ['Make it recognizable', 'Colors, type and graphics come together in a look that feels familiar wherever it appears.'],
+      ['Room to grow', 'Simple rules help new materials stay part of the same project.'],
+      ['Keep things clear', 'We show our ideas, explain the choices and agree on the next steps together.'],
+      ['Ready to use', 'You get the files and guidance you need to launch and keep building.']
     ],
-    processKicker: '04 / approach & process',
-    processTitle: 'From the task to a system ready to work and grow.',
-    processSteps: [
-      ['Introduction', 'We discuss the product, audience, task, constraints and expected result.', 'Outcome: a clear project scope'],
-      ['Research', 'We study the context and category, then identify what can make the project distinct.', 'Outcome: visual references'],
-      ['Direction', 'We propose the image, typography, color and core principles for presenting materials.', 'Outcome: an approved concept'],
-      ['Development', 'We build key layouts, states and adaptations for the agreed media.', 'Outcome: a working design system'],
-      ['Delivery', 'We prepare the materials, file structure and guidelines needed for further work.', 'Outcome: a complete handoff']
-    ],
-    faqKicker: '06 / FAQ',
     faqTitle: 'The essentials that usually matter before we begin.',
     faqItems: [
       ['How does the work begin?', 'With a short conversation about the project, the task and the result the design should achieve. We then confirm the scope, timing and working format.'],
@@ -277,26 +266,15 @@
     ]
   } : {
     servicesTitle: 'Список услуг', more: 'подробнее',
-    studioKicker: 'NEWERZI / о студии',
     studioTitle: 'Визуал собирает проект в одно целое.',
-    studioLead: 'NEWERZI — независимая студия визуальных систем. Мы помогаем проектам последовательно выглядеть и говорить с аудиторией: от первого образа и айдентики до сайта, социальных сетей, рекламы и движения.',
+    studioLead: 'Помогаем проектам найти свой визуальный язык и применять его на сайте, в соцсетях и других материалах.',
     studioItems: [
-      ['Сначала — смысл', 'Разбираемся, что проект предлагает, кому он нужен и какое впечатление должен оставить. Визуальное направление появляется из задачи, а не из случайного тренда.'],
-      ['Один узнаваемый язык', 'Соединяем типографику, цвет, композицию, изображения и движение так, чтобы проект одинаково уверенно выглядел на разных носителях.'],
-      ['Не отдельный макет, а система', 'Продумываем правила и состояния заранее. Благодаря этому дизайн можно развивать и переносить на новые форматы без потери характера.'],
-      ['Понятный процесс', 'Показываем логику решений и фиксируем согласованное направление. На каждом этапе понятно, что уже готово и что происходит дальше.'],
-      ['Материалы для реальной работы', 'Передаём готовые файлы и правила использования, чтобы результат работал после запуска, а не оставался только красивой презентацией.']
+      ['Сначала разбираемся', 'Смотрим, что вы делаете, для кого и какое впечатление хотите оставить. Потом ищем визуальное решение.'],
+      ['Чтобы вас узнавали', 'Подбираем цвета, шрифты и графику, которые складываются в цельный образ на любой площадке.'],
+      ['Дизайн на вырост', 'Задаём простые правила, чтобы новые материалы выглядели частью одного проекта.'],
+      ['Всё по делу', 'Показываем идеи, объясняем решения и заранее договариваемся о следующих шагах.'],
+      ['Готово к работе', 'Передаём файлы и понятные правила, с которыми можно спокойно запускаться и развиваться.']
     ],
-    processKicker: '04 / подход и этапы',
-    processTitle: 'От задачи к системе, готовой работать и развиваться.',
-    processSteps: [
-      ['Знакомство', 'Обсуждаем продукт, аудиторию, задачу, ограничения и ожидаемый результат.', 'Результат: понятный состав проекта'],
-      ['Исследование', 'Собираем контекст, смотрим на категорию и определяем, что поможет проекту отличаться.', 'Результат: визуальные ориентиры'],
-      ['Направление', 'Предлагаем образ, типографику, цвет и основные принципы подачи материалов.', 'Результат: выбранная концепция'],
-      ['Разработка', 'Собираем ключевые макеты, состояния и адаптации для согласованных носителей.', 'Результат: рабочая дизайн-система'],
-      ['Передача', 'Подготавливаем материалы, структуру файлов и правила, необходимые для дальнейшей работы.', 'Результат: готовый комплект']
-    ],
-    faqKicker: '06 / FAQ',
     faqTitle: 'Коротко о том, что обычно важно до старта.',
     faqItems: [
       ['С чего начинается работа?', 'С короткого разговора о проекте, задаче и том, какой результат должен дать дизайн. После этого уточняются состав, сроки и формат работы.'],
@@ -342,7 +320,6 @@
   studio.dataset.theme = 'dark';
   studio.innerHTML = `
     <div class="online-studio-intro online-reveal">
-      <p class="online-kicker">${pageCopy.studioKicker}</p>
       <h2>${pageCopy.studioTitle}</h2>
       <p>${pageCopy.studioLead}</p>
     </div>
@@ -350,22 +327,12 @@
       ${pageCopy.studioItems.map(([title, text], index) => `<article class="online-studio-item online-reveal"><span>${String(index + 1).padStart(2, '0')}</span><div><h3>${title}</h3><p>${text}</p></div></article>`).join('')}
     </div>`;
 
-  const process = document.createElement('section');
-  process.className = 'online-section online-process';
-  process.id = 'approach';
-  process.dataset.theme = 'dark';
-  process.innerHTML = `
-    <div class="online-process-head online-reveal"><p class="online-kicker">${pageCopy.processKicker}</p><h2>${pageCopy.processTitle}</h2></div>
-    <div class="online-process-list">
-      ${pageCopy.processSteps.map(([title, text, result], index) => `<article class="online-process-step online-reveal"><span>${String(index + 1).padStart(2, '0')}</span><div><h3>${title}</h3><p>${text}</p><small>${result}</small></div></article>`).join('')}
-    </div>`;
-
   const faq = document.createElement('section');
   faq.className = 'online-section online-faq';
   faq.id = 'faq';
   faq.dataset.theme = 'dark';
   faq.innerHTML = `
-    <div class="online-faq-head online-reveal"><p class="online-kicker">${pageCopy.faqKicker}</p><h2>${pageCopy.faqTitle}</h2></div>
+    <div class="online-faq-head online-reveal"><h2>${pageCopy.faqTitle}</h2></div>
     <div class="online-faq-list">
       ${pageCopy.faqItems.map(([question, answer]) => `<div class="online-faq-item online-reveal"><button class="online-faq-question" type="button" aria-expanded="false">${question}<span aria-hidden="true">+</span></button><div class="online-faq-answer"><div><p>${answer}</p></div></div></div>`).join('')}
     </div>`;
@@ -459,7 +426,7 @@
       </div></div>
     </div>`;
 
-  more.after(services, studio, process, reviews, faq, brief);
+  more.after(services, studio, reviews, faq, brief);
 
   const header = document.querySelector('#header');
   if (header) {
