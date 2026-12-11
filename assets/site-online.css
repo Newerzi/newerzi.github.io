@@ -322,12 +322,14 @@ body.home-modern-v3 .online-studio-item {
   padding: clamp(28px, 3.4vw, 60px) 0;
   border-top: 1px solid var(--online-line);
 }
+body.home-modern-v3 .online-studio-item:first-child { border-top: 0; }
 body.home-modern-v3 .online-studio-item:last-child { border-bottom: 1px solid var(--online-line); }
 body.home-modern-v3 .online-studio-item > span { color: #777; font: 500 13px/1 Manrope, Arial, sans-serif; }
 body.home-modern-v3 .online-studio-item h3 { margin: 0 0 18px; font: 500 clamp(28px, 3vw, 54px)/.98 Manrope, Arial, sans-serif; letter-spacing: -.05em; }
 body.home-modern-v3 .online-studio-item p { max-width: 700px; margin: 0; color: #8f8f8f; font: 400 clamp(16px, 1.18vw, 21px)/1.42 Manrope, Arial, sans-serif; }
 
 body.home-modern-v3 .online-faq-head { margin-bottom: clamp(48px, 7vw, 120px); }
+body.home-modern-v3[data-lang="ru"] .online-faq-head h2 { font-size: clamp(22px, 4.7vw, 72px); white-space: nowrap; }
 
 /* Review cards are a bottom-anchored three-card deck, not a horizontal track. */
 body.home-modern-v3 .home-reviews-v5 { padding: clamp(78px, 7vw, 128px) 7% clamp(96px, 9vw, 160px); background: var(--online-bg); }
