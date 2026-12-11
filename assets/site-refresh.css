@@ -68,21 +68,27 @@ body {
   mask-image: var(--glass-mask);
   -webkit-mask-repeat: no-repeat;
   mask-repeat: no-repeat;
-  -webkit-backdrop-filter: blur(var(--glass-blur));
-  backdrop-filter: blur(var(--glass-blur));
+  -webkit-backdrop-filter: blur(var(--glass-current-blur, 0px));
+  backdrop-filter: blur(var(--glass-current-blur, 0px));
+  transition: -webkit-backdrop-filter .45s ease, backdrop-filter .45s ease;
 }
 
-.header-glass {
-  opacity: 0;
-  transition: opacity .7s cubic-bezier(.22, 1, .36, 1);
-}
-
+.header-glass,
 .header-glass.active {
-  opacity: 1;
+  opacity: var(--glass-reveal, 0);
+  visibility: visible;
+  transition: opacity .45s ease;
+}
+
+.menu-visible .header-glass,
+.menu-visible .header-glass.active {
+  opacity: 0;
+  visibility: hidden;
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .header-glass { transition-duration: .01ms; }
+  .header-glass,
+  .header-glass-layer { transition-duration: .01ms; }
 }
 
 .menu-visible .header.scrolled {
