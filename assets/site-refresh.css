@@ -59,6 +59,12 @@ body {
   isolation: isolate;
 }
 
+@property --glass-current-blur {
+  syntax: '<length>';
+  inherits: false;
+  initial-value: 0px;
+}
+
 .header-glass-layer {
   position: absolute;
   inset: 0;
@@ -68,26 +74,34 @@ body {
   mask-image: var(--glass-mask);
   -webkit-mask-repeat: no-repeat;
   mask-repeat: no-repeat;
-  -webkit-backdrop-filter: blur(var(--glass-current-blur, 0px));
-  backdrop-filter: blur(var(--glass-current-blur, 0px));
-  transition: -webkit-backdrop-filter .45s ease, backdrop-filter .45s ease;
+  --glass-current-blur: 0px;
+  -webkit-backdrop-filter: blur(var(--glass-current-blur));
+  backdrop-filter: blur(var(--glass-current-blur));
+  transition: --glass-current-blur 1.1s ease-in-out;
+}
+
+.header-glass.glass-visible .header-glass-layer {
+  --glass-current-blur: var(--glass-blur);
 }
 
 .header-glass,
 .header-glass.active {
-  opacity: var(--glass-reveal, 0);
+  opacity: 1;
   visibility: visible;
-  transition: opacity .45s ease;
 }
 
 .menu-visible .header-glass,
 .menu-visible .header-glass.active {
-  opacity: 0;
   visibility: hidden;
 }
 
+@supports (-moz-appearance: none) {
+  .header-glass-layer {
+    transition: backdrop-filter 1.1s ease-in-out;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
-  .header-glass,
   .header-glass-layer { transition-duration: .01ms; }
 }
 

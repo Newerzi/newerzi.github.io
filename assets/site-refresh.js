@@ -17,22 +17,20 @@
       const layer = document.createElement('span');
       layer.className = 'header-glass-layer';
       layer.style.zIndex = index + 1;
+      layer.style.setProperty('--glass-blur', `${blur}px`);
       layer.style.setProperty('--glass-mask', mask);
       return layer;
     });
     headerGlass.replaceChildren(...glassLayers);
 
     let glassFrame = 0;
-    let glassProgress = -1;
+    let glassVisible = null;
     const syncGlass = () => {
       glassFrame = 0;
-      const progress = Math.min(1, Math.max(0, window.scrollY / 160));
-      if (progress === glassProgress) return;
-      glassProgress = progress;
-      headerGlass.style.setProperty('--glass-reveal', progress.toFixed(3));
-      glassLayers.forEach((layer, index) => {
-        layer.style.setProperty('--glass-current-blur', `${(layers[index][0] * progress).toFixed(2)}px`);
-      });
+      const visible = window.scrollY > 1;
+      if (visible === glassVisible) return;
+      glassVisible = visible;
+      headerGlass.classList.toggle('glass-visible', visible);
     };
     const queueGlass = () => {
       if (!glassFrame) glassFrame = requestAnimationFrame(syncGlass);
