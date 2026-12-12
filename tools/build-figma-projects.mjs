@@ -58,7 +58,7 @@ for (const lang of ['ru', 'en']) {
       <section class="pf-gallery pf-inner" aria-label="${tx('Галерея проекта', 'Project gallery')}"><div class="pf-gallery-pair">${photo(2)}${photo(3)}</div>${photo(1, 'pf-gallery-wide')}<div class="pf-gallery-pair">${photo(4)}${photo(5)}</div></section>
       <section class="pf-related pf-inner"><div class="pf-related-head"><div><span>${tx('Продолжить просмотр', 'Keep exploring')}</span><h2>${tx('Другие проекты', 'Other projects')}</h2></div><a href="${prefix}/works/">${tx('Все работы', 'All work')} <span aria-hidden="true">↗</span></a></div><div class="pf-related-grid">${related}</div></section>
     </main>`;
-    const nextHtml = item.html.replace(/<main id="main"[\s\S]*?<\/main>/, main).replace('</head>', '<link rel="stylesheet" href="/assets/project-figma.css?v=20261212-1"></head>');
+    const nextHtml = item.html.replace(/<main id="main"[\s\S]*?<\/main>/, main).replace('</head>', '<link rel="stylesheet" href="/assets/project-figma.css?v=20261212-2"></head>');
     fs.writeFileSync(item.file, nextHtml);
   }
 }
