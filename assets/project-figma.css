@@ -32,6 +32,8 @@
 .pf-result-card{display:flex;flex-direction:column;justify-content:space-between;min-height:375px;padding:48px}
 .pf-result-card span{max-width:30ch;color:#aaa;font-size:clamp(15px,1.1vw,20px);line-height:1.35}
 .pf-result-card strong{font-size:clamp(48px,5.2vw,100px);font-weight:500;line-height:.9;letter-spacing:-.07em}
+.pf-result-bottom{display:grid;justify-items:start;gap:10px}
+.pf-result-bottom p{max-width:32ch;margin:0;color:#e5e5e5;font-size:clamp(14px,1vw,18px);line-height:1.25;letter-spacing:-.025em}
 .pf-gallery{display:grid;gap:26px;padding-bottom:72px}
 .pf-gallery-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}
 .pf-gallery-pair .pf-photo{aspect-ratio:1.2;border-radius:30px}
