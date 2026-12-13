@@ -6,7 +6,7 @@
   const dialog = document.createElement('dialog');
   dialog.className = 'pf-view';
   dialog.setAttribute('aria-label', en ? 'Project images' : 'Изображения проекта');
-  dialog.innerHTML = '<div class="pf-frame"><img alt="" draggable="false"><button type="button" class="pf-close" autofocus><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M5 5L19 19M19 5L5 19" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button></div>';
+  dialog.innerHTML = '<div class="pf-frame"><img alt="" draggable="false"><button type="button" class="pf-close" autofocus></button></div>';
   document.body.append(dialog);
   const frame = dialog.firstElementChild;
   const image = frame.querySelector('img');
@@ -28,7 +28,6 @@
     const width = Math.min(dialog.clientWidth - gap * 2, (dialog.clientHeight - gap * 2) * ratio);
     frame.style.width = width + 'px';
     frame.style.height = width / ratio + 'px';
-    frame.classList.toggle('inside', dialog.clientWidth < 768 && (dialog.clientWidth - width) / 2 < 40);
     zoom(1);
   }
   function motion(back) {
